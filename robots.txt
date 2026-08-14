@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-enrkz7.juragan89.xyz/sitemap.xml
